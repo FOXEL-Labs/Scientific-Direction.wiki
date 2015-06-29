@@ -98,9 +98,9 @@ This section gives the overview of the laboratories and their publication. Labor
 
 **Laboratory links**
 
-* [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry)
+* [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry/wiki)
 * [Research organisation](https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry)
 
-** Laboratory publications**
+**Laboratory publications**
 
 ---
