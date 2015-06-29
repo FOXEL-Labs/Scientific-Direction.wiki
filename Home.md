@@ -97,14 +97,12 @@ This section gives the overview of the laboratories and their publication. Labor
 </p>
 
 ### Scientific Direction
----
 
 * [Presentation repository](https://github.com/FOXEL-Labs/FOXEL-Labs/wiki)
 * [Research organisation](https://github.com/FOXEL-Labs)
 
 **Laboratory publications**
 
----
 ### Laboratory of Photogrammetry
 
 * [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry/wiki)
@@ -112,7 +110,6 @@ This section gives the overview of the laboratories and their publication. Labor
 
 **Laboratory publications**
 
----
 ### Laboratory of Geodesy
 
 * [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/wiki)
@@ -120,7 +117,6 @@ This section gives the overview of the laboratories and their publication. Labor
 
 **Laboratory publications**
 
----
 ### Laboratory of Certification
 
 * [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Certification/wiki)
