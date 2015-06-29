@@ -29,6 +29,15 @@ The scientific direction is in charge of research center administration and the 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="128">
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+**Pr. Michel Léonard** <br /> 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+Research Center Director <br />
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+**Pr. Michel Léonard** <br /> 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+Research Center Director
+
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="128"> <br />
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Pr. Michel Léonard** <br /> 
