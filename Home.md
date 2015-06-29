@@ -19,9 +19,12 @@ societal breakthrough.
 This repository is dedicated to the scientific direction of the FOXEL Labs research center and to the communication of the center.
 </p>
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="128">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="128"> <br />
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Pr. Michel Léonard** <br /> Research Center Director
 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="128"> <br />
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Nils Hamel** <br /> Research Center Deputy Director
