@@ -109,3 +109,18 @@ This section gives the overview of the laboratories and their publication. Labor
 **Laboratory publications**
 
 ---
+### Laboratory of Geodesy
+
+* [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/wiki)
+* [Research organisation](https://github.com/FOXEL-Labs/Laboratory-of-Geodesy)
+
+**Laboratory publications**
+
+---
+### Laboratory of Certification
+
+* [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Certification/wiki)
+* [Research organisation](https://github.com/FOXEL-Labs/Laboratory-of-Certification)
+
+**Laboratory publications**
+
