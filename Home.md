@@ -13,13 +13,11 @@ into society while addressing the challenges brought by their technological and
 societal breakthrough.
 </p>
 
-## Fellows of the FOXEL Labs
+## Research center fellows
 
 <p align="justify">
 This section gives the list of FOXEL Labs fellows and their position in the research center. Each laboratory offers a similar page to gives a more detailed presentation of its research fellows.
 </p>
-
-### Scientific Direction
 
 <p align="justify">
 The scientific direction is in charge of research center administration and the survey of the conducted research in each laboratories. The scientific direction is the meeting point of the laboratories head and is also the privileged interlocutor for partnerships.
@@ -38,8 +36,6 @@ Research Center Director
 **Nils Hamel** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Research Center Deputy Director
-
-### Laboratories Fellows
 
 <p align="justify">
 This section gives a presentation of the research fellow engaged in a laboratory. A more detailed presentation of the position is given on each laboratory repository on this organisation.
@@ -66,7 +62,7 @@ Laboratory of Photogrammetry Director
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Laboratory of Photogrammetry Research Fellow
 
-### Honorary Member
+---
 
 <p align="justify">
 Without the support and the confidence of the following honorary member, the FOXEL Labs would not have emerged as is did.
