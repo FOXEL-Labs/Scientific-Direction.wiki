@@ -96,7 +96,8 @@ FOXEL Shareholder
 This section gives the overview of the laboratories and their publication. Laboratories have a presentation repository that belong to the FOXEL Labs main organisation in which publications are released. Moreover, the laboratories have their own organisation and the developments files are organised in their repositories, each repository covering a specific domain of research of the laboratory.
 </p>
 
-### Scientific Direction ---
+### Scientific Direction
+---
 
 * [Presentation repository](https://github.com/FOXEL-Labs/FOXEL-Labs/wiki)
 * [Research organisation](https://github.com/FOXEL-Labs)
