@@ -23,8 +23,6 @@ This section gives the list of FOXEL Labs fellows and their position in the rese
 The scientific direction is in charge of research center administration and the survey of the conducted research in each laboratories. The scientific direction is the meeting point of the laboratories head and is also the privileged interlocutor for partnerships.
 </p>
 
----
-
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="128"> <br />
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
@@ -38,8 +36,6 @@ Research Center Director
 **Nils Hamel** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Research Center Deputy Director
-
----
 
 <p align="justify">
 This section gives a presentation of the research fellow engaged in a laboratory. A more detailed presentation of the position is given on each laboratory repository on this organisation.
@@ -66,10 +62,8 @@ Laboratory of Photogrammetry Director
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Laboratory of Photogrammetry Research Fellow
 
----
-
 <p align="justify">
-Without the support and the confidence of the following honorary member, the FOXEL Labs would not have emerged as is did.
+Without the support and the confidence of the following honorary member, the FOXEL Labs would not have emerged as they did.
 </p>
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
