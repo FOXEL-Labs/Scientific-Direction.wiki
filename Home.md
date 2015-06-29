@@ -23,66 +23,66 @@ This section gives the list of FOXEL Labs fellows and their position in the rese
 The scientific direction is in charge of research center administration and the survey of the conducted research in each laboratories. The scientific direction is the meeting point of the laboratories head and is also the privileged interlocutor for partnerships.
 </p>
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="160">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="160">
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Pr. Michel Léonard** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Research Center Director
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Nils Hamel** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Research Center Deputy Director
 
 <p align="justify">
 This section gives a presentation of the research fellow engaged in a laboratory. A more detailed presentation of the position is given on each laboratory repository on this organisation.
 </p>
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/alexandre-kraft.jpg?raw=true" width="160"> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/pierre-moulon.jpg?raw=true" width="160">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/stephane-flotron.jpg?raw=true" width="160"> <br />
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Alexandre Kraft** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Laboratory of Certification Research Fellow
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Pierre Moulon** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Laboratory of Photogrammetry Director
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Stéphane Flotron** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Laboratory of Photogrammetry Research Fellow
 
 <p align="justify">
 Without the support and the confidence of the following honorary members, the FOXEL Labs would not have emerged as they did.
 </p>
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/lionel-lourdin.jpg?raw=true" width="160"> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/olivier-wasem.jpg?raw=true" width="160">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/raymond-jacot.jpg?raw=true" width="160">
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Lionel Lourdin** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Co Founder of FOXEL
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Olivier Wasem** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Co Founder of FOXEL
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
