@@ -130,3 +130,6 @@ This section gives the overview of the laboratories and their publication. Labor
 The scientific direction is in charge of the organisation and the framework of the research center. It is then responsible of ethical survey of the conducted research in the laboratories and the external communication. Moreover, laboratory creation and laboratory director nomination is also under the responsibility of the scientific direction.
 </p>
 
+<p align="justify">
+Laboratory directors are responsible of the conducted research and their ability to fulfil the research and development needs according to the state of the technology and solutions. They are the bridge between the scientific direction and research conducted under their supervision to bring innovative solutions from pure research toward industrial solutions. As the scientific direction gives the general direction of research, the laboratory directors have the flexibility to nominate their laboratory research fellows. Moreover, the internal organisation of the laboratory is also under the responsibility of their director.
+</p>
