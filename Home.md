@@ -15,6 +15,9 @@ societal breakthrough.
 
 ## Scientific direction
 
+<p align="left">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="128"> 
+</p>
 
 <p align="left">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="128"> 
