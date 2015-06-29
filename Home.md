@@ -12,3 +12,11 @@ from all background in order to bring FOXEL technologies and their subsequent se
 into society while addressing the challenges brought by their technological and  	
 societal breakthrough.
 </p>
+
+## Scientific direction
+
+
+<p align="left">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="256"> 
+</p>
+
