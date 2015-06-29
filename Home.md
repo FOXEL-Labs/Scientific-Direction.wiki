@@ -138,5 +138,10 @@ Laboratory directors are responsible of the conducted research and their ability
 As research for research is clearly not the goal of the FOXEL Labs research center, and taking into account that documenting each single research code is a wishful thinking, the internal organisation of the research center impose a way of conducting the research in each laboratory : 
 </p>
 
-* The github wiki of each laboratory repository is used to provided a minimal documentation of the research code. The framework of this documentation has to follow the wiki provided by the laboratory of certification
-* Any conducted research, of sub-research, as to follow the usual scientific framework in the way a publications are expected and the wiki of the laboratories on the main research center organisation are used to publish them. Those publication are seen as intermediates publication supporting the edition of scientific publications.
+<p align="justify"><i>
+The github wiki of each laboratory repository is used to provided a minimal documentation of the research code. The framework of this documentation has to follow the wiki provided by the laboratory of certification
+</i></p>
+
+<p align="justify"><i>
+Any conducted research, of sub-research, as to follow the usual scientific framework in the way a publications are expected and the wiki of the laboratories on the main research center organisation are used to publish them. Those publication are seen as intermediates publication supporting the edition of scientific publications.
+</i></p>
