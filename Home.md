@@ -25,7 +25,7 @@ The scientific direction is in charge of research center administration and the 
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="128">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="92">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="128">
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
@@ -43,21 +43,22 @@ This section gives a presentation of the research fellow engaged in a laboratory
 </p>
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/alexandre-kraft.jpg?raw=true" width="128"> <br />
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/alexandre-kraft.jpg?raw=true" width="128"> 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/pierre-moulon.jpg?raw=true" width="128">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/stephane-flotron.jpg?raw=true" width="128"> <br />
+
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Alexandre Kraft** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Laboratory of Certification Research Fellow
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/pierre-moulon.jpg?raw=true" width="128"> <br />
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Pierre Moulon** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Laboratory of Photogrammetry Director
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/stephane-flotron.jpg?raw=true" width="128"> <br />
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Stéphane Flotron** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
