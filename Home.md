@@ -124,3 +124,9 @@ This section gives the overview of the laboratories and their publication. Labor
 
 **Laboratory publications**
 
+## Internal organisation
+
+<p align="justify">
+The scientific direction is in charge of the organisation and the framework of the research center. It is then responsible of ethical survey of the conducted research in the laboratories and the external communication. Moreover, laboratory creation and laboratory director nomination is also under the responsibility of the scientific direction.
+</p>
+
