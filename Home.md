@@ -133,3 +133,10 @@ The scientific direction is in charge of the organisation and the framework of t
 <p align="justify">
 Laboratory directors are responsible of the conducted research and their ability to fulfil the research and development needs according to the state of the technology and solutions. They are the bridge between the scientific direction and research conducted under their supervision to bring innovative solutions from pure research toward industrial solutions. As the scientific direction gives the general direction of research, the laboratory directors have the flexibility to nominate their laboratory research fellows. Moreover, the internal organisation of the laboratory is also under the responsibility of their director.
 </p>
+
+<p align="justify">
+As research for research is clearly not the goal of the FOXEL Labs research center, and taking into account that documenting each single research code is a wishful thinking, the internal organisation of the research center impose a way of conducting the research in each laboratory : 
+</p>
+
+* The github wiki of each laboratory repository is used to provided a minimal documentation of the research code. The framework of this documentation has to follow the wiki provided by the laboratory of certification
+* Any conducted research, of sub-research, as to follow the usual scientific framework in the way a publications are expected and the wiki of the laboratories on the main research center organisation are used to publish them. Those publication are seen as intermediates publication supporting the edition of scientific publications.
