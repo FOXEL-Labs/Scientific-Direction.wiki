@@ -69,21 +69,22 @@ Without the support and the confidence of the following honorary members, the FO
 </p>
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/lionel-lourdin.jpg?raw=true" width="128"> <br />
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/lionel-lourdin.jpg?raw=true" width="128"> 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/olivier-wasem.jpg?raw=true" width="128">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/raymond-jacot.jpg?raw=true" width="128">
+
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Lionel Lourdin** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Co Founder of FOXEL
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/olivier-wasem.jpg?raw=true" width="128"> <br />
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Olivier Wasem** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 Co Founder of FOXEL
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/raymond-jacot.jpg?raw=true" width="128"> <br />
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 **Raymond Jacot** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
