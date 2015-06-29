@@ -17,6 +17,6 @@ societal breakthrough.
 
 
 <p align="left">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="256"> 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="128"> 
 </p>
 
