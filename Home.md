@@ -13,10 +13,10 @@ into society while addressing the challenges brought by their technological and
 societal breakthrough.
 </p>
 
-## FOXEL Labs fellows 
+## Fellows of the FOXEL Labs
 
 <p align="justify">
-...
+This section gives the list of FOXEL Labs fellows and their position in the research center.
 </p>
 
 ### Scientific direction
