@@ -87,7 +87,7 @@ Co Founder of FOXEL
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 FOXEL Shareholder
 
-## Research center laboratories and publications
+## Laboratories and publications
 
 <p align="justify">
 This section gives the overview of the laboratories and their publication. Laboratories have a presentation repository that belong to the FOXEL Labs main organisation in which publications are released. Moreover, the laboratories have their own organisation and the developments files are organised in their repositories, each repository covering a specific domain of research of the laboratory.
