@@ -25,7 +25,7 @@ The scientific direction is in charge of research center administration and the 
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/michel-leonard.jpg?raw=true" width="160">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/nils-hamel.jpg?raw=true" width="160">
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
@@ -44,9 +44,9 @@ This section gives a presentation of the research fellow engaged in a laboratory
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/alexandre-kraft.jpg?raw=true" width="160"> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/pierre-moulon.jpg?raw=true" width="160">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/stephane-flotron.jpg?raw=true" width="160"> <br />
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
@@ -70,9 +70,9 @@ Without the support and the confidence of the following honorary members, the FO
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/lionel-lourdin.jpg?raw=true" width="160"> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/olivier-wasem.jpg?raw=true" width="160">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/raymond-jacot.jpg?raw=true" width="160">
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
