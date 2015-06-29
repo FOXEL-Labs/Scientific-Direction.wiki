@@ -85,9 +85,9 @@ Co Founder of FOXEL
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Co Founder of FOXEL
 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Raymond Jacot** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="64">
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 FOXEL Shareholder
 
 ## Laboratories and publications
