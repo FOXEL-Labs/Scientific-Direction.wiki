@@ -1,4 +1,4 @@
-## Overview
+## Scientific Direction <br /> Research center scientific direction
 
 <p align="justify">
 The FOXEL Labs research center is originally created to offer a framework for
