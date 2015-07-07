@@ -121,6 +121,8 @@ This section gives the overview of the laboratories and their publication. Labor
 
 **Laboratory letters**
 
+* [N. Hamel, Rigid transformation estimation (Research Letters, March 2015)](https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/wiki/rigid-transformation-estimation-031115)
+
 * [[N. Hamel, Rigid transformation estimation (Research Letters, March 2015)|rigid-transformation-estimation-031115]]
 
 **Laboratory publications**
