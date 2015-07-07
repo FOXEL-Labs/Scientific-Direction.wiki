@@ -101,12 +101,16 @@ This section gives the overview of the laboratories and their publication. Labor
 * [Presentation repository](https://github.com/FOXEL-Labs/FOXEL-Labs/wiki)
 * [Research organisation](https://github.com/FOXEL-Labs)
 
+**Laboratory letters**
+
 **Laboratory publications**
 
 ### Laboratory of Photogrammetry
 
 * [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry/wiki)
 * [Research organisation](https://github.com/FOXEL-Labs-Photogrammetry)
+
+**Laboratory letters**
 
 **Laboratory publications**
 
@@ -115,12 +119,18 @@ This section gives the overview of the laboratories and their publication. Labor
 * [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/wiki)
 * [Research organisation](https://github.com/FOXEL-Labs-Geodesy)
 
+**Laboratory letters**
+
+* [[N. Hamel, Rigid transformation estimation (Research Letters, March 2015)|rigid-transformation-estimation-031115]]
+
 **Laboratory publications**
 
 ### Laboratory of Certification
 
 * [Presentation repository](https://github.com/FOXEL-Labs/Laboratory-of-Certification/wiki)
 * [Research organisation](https://github.com/FOXEL-Labs-Certification)
+
+**Laboratory letters**
 
 **Laboratory publications**
 
