@@ -134,6 +134,8 @@ This section gives the overview of the laboratories and their publication. Labor
 
 **Laboratory publications**
 
+* <a href="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/pubs/module-certification-lc-mc0415/module-certification-lc-mc0415.pdf">N. Hamel, LC-MC0415 (Certification of modules, July 2015)</a>
+
 ## Internal organisation
 
 <p align="justify">
