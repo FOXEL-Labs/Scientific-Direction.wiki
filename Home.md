@@ -126,6 +126,8 @@ This section gives the overview of the laboratories and their publication. Labor
 
 **Laboratory letters**
 
+* [N. Hamel, Geodetic certification LC-GC0715/SIG0715 (FOXEL Labs Letters, September 2015)](https://github.com/FOXEL-Labs/Laboratory-of-Certification/wiki/Geodetic-certification-LC-GC0715-SIG-0715)
+
 **Laboratory publications**
 
 * <a href="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/pubs/module-certification-lc-mc0415/module-certification-lc-mc0415.pdf">N. Hamel, LC-MC0415 (Certification of modules, July 2015)</a>
