@@ -82,6 +82,7 @@ Board member
 This section gives a presentation of the fellow contributor to the FOXEL Labs that were or are engaged in the researches and developments conducted by the FOXEL Labs laboratories.
 </p>
 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/stephane-flotron.jpg?raw=true" width="160"> <br />
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
