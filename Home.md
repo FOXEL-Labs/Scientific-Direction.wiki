@@ -76,7 +76,7 @@ Co Founder of FOXEL
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Raymond Jacot** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
-Board member
+Board Member
 
 <p align="justify">
 This section gives a presentation of the fellow contributor to the FOXEL Labs that were or are engaged in the researches and developments conducted by the FOXEL Labs laboratories.
@@ -88,7 +88,7 @@ This section gives a presentation of the fellow contributor to the FOXEL Labs th
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Stéphane Flotron** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
-Laboratory of Photogrammetry Research Fellow
+Laboratory of Photogrammetry Contributor
 
 ## Laboratories and publications
 
