@@ -47,7 +47,6 @@ This section gives a presentation of the research fellow engaged in a laboratory
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/pierre-moulon.jpg?raw=true" width="160">
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/stephane-flotron.jpg?raw=true" width="160"> <br />
 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Alexandre Kraft** <br /> 
@@ -58,11 +57,6 @@ Laboratory of Certification Research Fellow
 **Pierre Moulon** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 Laboratory of Photogrammetry Director
-
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
-**Stéphane Flotron** <br /> 
-<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
-Laboratory of Photogrammetry Research Fellow
 
 <p align="justify">
 Without the support and the confidence of the following honorary members, the FOXEL Labs would not have emerged as they did.
@@ -82,7 +76,18 @@ Co Founder of FOXEL
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
 **Raymond Jacot** <br /> 
 <img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
-FOXEL Shareholder
+Board member
+
+<p align="justify">
+This section gives a presentation of the fellow contributor to the FOXEL Labs that were or are engaged in the researches and developments conducted by the FOXEL Labs laboratories.
+</p>
+
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/stephane-flotron.jpg?raw=true" width="160"> <br />
+
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
+**Stéphane Flotron** <br /> 
+<img src="https://github.com/FOXEL-Labs/FOXEL-Labs/blob/master/people/space.jpg?raw=true" width="32">
+Laboratory of Photogrammetry Research Fellow
 
 ## Laboratories and publications
 
